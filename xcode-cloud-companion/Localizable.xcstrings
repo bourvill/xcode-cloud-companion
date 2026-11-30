@@ -7696,6 +7696,16 @@
         }
       }
     },
+    "Launch a build…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lancer un build…"
+          }
+        }
+      }
+    },
     "Launch this workflow" : {
       "localizations" : {
         "fr" : {
